@@ -180,5 +180,4 @@ No built-in PCA functions (e.g., `sklearn.decomposition.PCA`) or covariance func
 This project is developed as part of the SIP (Semester Internship Program) course at IIT Bombay.
 
 ## 👤 Author
-Yaksh Bhesaniya & Team
-Developed for IIT Bombay SIP Project - Sem 1
+**Apurba**
